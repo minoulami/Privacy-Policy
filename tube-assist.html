@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tube Assist | 개인정보 처리방침 · Privacy Policy</title>
+<title>Oqupie Assist | 개인정보 처리방침 · Privacy Policy</title>
 <style>
 :root{color-scheme:light dark;--bg:#f5f7fa;--paper:#fff;--ink:#202936;--muted:#556273;--line:#dce2ea;--link:#1558ad}
 @media(prefers-color-scheme:dark){:root{--bg:#151922;--paper:#202632;--ink:#edf1f7;--muted:#b4bfce;--line:#394354;--link:#9bc8ff}}
@@ -21,46 +21,48 @@ html.language-ready section>h2{position:absolute;width:1px;height:1px;padding:0;
 </style>
 </head>
 <body><main>
-<header><p class="meta">Tube Assist · Chrome Extension</p><h1>개인정보 처리방침<br><span lang="en">Privacy Policy</span></h1><p class="meta">작성일 / Last updated: 2026-11-28 · v0.1.0</p><nav class="language-tabs" aria-label="Language"><a id="tab-ko" href="#ko" aria-controls="ko" lang="ko">한국어</a><a id="tab-en" href="#en" aria-controls="en" lang="en">English</a></nav></header>
+<header><p class="meta">Oqupie Assist · Chrome Extension</p><h1>개인정보 처리방침<br><span lang="en">Privacy Policy</span></h1><p class="meta">작성일 / Last updated: 2026-11-30 · v0.2.0</p><nav class="language-tabs" aria-label="Language"><a id="tab-ko" href="#ko" aria-controls="ko" lang="ko">한국어</a><a id="tab-en" href="#en" aria-controls="en" lang="en">English</a></nav></header>
 <section id="ko" lang="ko" aria-labelledby="tab-ko">
 <h2>한국어</h2>
-<p>Tube Assist는 권한을 보유한 고객지원 담당자가 기존 업무 시스템에서 회원 정보를 조회할 수 있도록 지원하는 Chrome 확장 프로그램입니다. 이 방침은 확장 프로그램 자체의 개인정보 처리에 적용됩니다.</p>
+<p>Oqupie Assist(이전 명칭 Tube Assist)는 권한을 보유한 고객지원 담당자가 오큐파이 문의 이력, 고객 메모 및 연동 업무 시스템의 회원 정보를 확인하도록 지원하는 비공식 Chrome 확장 프로그램입니다. 이 방침은 확장 프로그램 자체의 개인정보 처리에 적용됩니다.</p>
+<p><strong>2026-11-30 개정 안내:</strong> v0.2.0부터 문의 상세 진입 시 고객 문의 이력과 메모를 자동 조회하고, 선택한 문의의 미리보기를 제공합니다.</p>
 <h3>1. 처리하는 정보 및 목적</h3>
-<ul><li>오큐파이 문의 화면의 고객 이름(닉네임 태그 추출용), 이메일 주소, 사용자 ID 및 현재 문의 식별 정보: 검색 대상과 현재 문의를 식별하기 위해 사용합니다.</li><li>회원번호(플레이어 ID), KG ID, Member ID, 게임명, 계정 상태(제재·보호 상태 포함), 회원 조회 링크 및 관련 식별자: 회원 정보를 표시하고 상세 조회 및 숩 검색을 지원하기 위해 사용합니다.</li><li>선택한 검색 방식(#, PC, Email): 마지막 선택을 기억하기 위해 사용합니다.</li></ul>
-<p>회원 정보 검색 및 다른 업무 시스템으로의 조회 이동은 사용자의 명시적인 조회 또는 버튼 클릭에 따라 수행합니다. 이 목적과 관계없는 광고, 프로파일링 또는 분석에 정보를 사용하지 않습니다.</p>
+<ul><li>고객 이름, 닉네임 태그, 이메일, 사용자 ID, 고객 ID 및 문의 식별자: 현재 고객 및 검색 대상 식별.</li><li>문의 번호, 제목, 상태, 게임명, 분류, 언어, 날짜 및 문의·답변 내용, 고객 메모 내용과 작성자·작성일: 상태별 이력 집계, 목록, 메모 및 미리보기 제공. 이력 응답에는 본문이 포함될 수 있으며 목록에는 본문을 제외하고 표시합니다. 자유 서술 내용에는 고객이 입력한 연락처, 결제·건강 관련 정보 등 민감한 내용이 포함될 수 있습니다.</li><li>플레이어 ID, KG ID, Member ID, 게임명, 계정 상태(제재·보호 포함) 및 조회 링크: 회원 조회 및 숩 검색.</li><li>현재 구버전 페이지의 CSRF 토큰 및 기존 인증 세션: 오큐파이의 정상적인 인증된 조회 요청 수행.</li><li>선택한 검색 방식(#, PC, Email): 마지막 선택 기억.</li></ul>
+<p>문의 이력과 고객 메모는 문의 상세 진입 시 자동 조회하며 새로고침으로 다시 조회할 수 있습니다. 문의 미리보기 및 회원 검색은 사용자 조작에 따라 수행합니다. 문의 및 고객 메모의 등록·수정·삭제 기능은 제공하지 않습니다.</p>
 <h3>2. 처리 방식 및 정보 전달</h3>
-<p>확장 프로그램은 허용된 오큐파이, Tube Admin 및 숩 회원관리 시스템의 웹페이지에서 필요한 정보를 읽고, 사용자가 로그인한 기존 세션을 이용해 HTTPS로 해당 업무 시스템의 검색을 수행합니다. 선택한 검색 식별자(닉네임 태그, 이메일 또는 PC 사용자 ID)는 Tube Admin에, 숩 검색을 선택한 경우 Member ID는 숩 회원관리 시스템에 전달됩니다. 회원 상세 조회 시 관련 식별자가 업무 시스템의 URL에 포함될 수 있습니다.</p>
-<p>확장 프로그램은 별도의 개발자 서버, 광고 서비스, 분석 서비스 또는 데이터 중개업체로 고객정보를 전송하지 않으며, 고객정보를 판매하지 않습니다. 비밀번호나 인증 토큰을 별도로 수집하거나 저장하지 않습니다. 각 업무 시스템이 자체적으로 처리하는 데이터와 로그에는 해당 시스템의 정책 및 조직의 관리 규정이 적용됩니다.</p>
+<p>지원하는 오큐파이, Tube Admin, 숩 회원관리 시스템에서 기존 로그인 세션으로 HTTPS 요청을 수행합니다. 고객 ID, 문의 ID, 페이지 조회 정보 및 필요한 CSRF 토큰은 오큐파이에 전달합니다. 선택한 닉네임 태그, 이메일 또는 PC 사용자 ID는 Tube Admin에, 숩 검색을 선택한 경우 Member ID는 숩 회원관리 시스템에 전달합니다. 상세 조회 시 관련 식별자가 업무 시스템 URL에 포함될 수 있습니다. 메모 링크를 직접 열면 해당 링크의 목적지로 이동합니다.</p>
+<p>확장 프로그램은 고객정보를 별도의 개발자 서버, 광고·분석 서비스 또는 데이터 중개업체에 전송하거나 판매하지 않습니다. 비밀번호를 수집하지 않으며 인증 세션 및 CSRF 토큰을 별도로 저장하지 않습니다. 업무 시스템의 자체 기록에는 해당 시스템 및 조직의 정책이 적용됩니다.</p>
 <h3>3. 저장 및 보유 기간</h3>
-<p>고객정보와 조회 결과는 기능 수행을 위한 브라우저 메모리 및 화면에서 일시적으로 처리하며 확장 프로그램 자체의 영구 저장소나 개발자 데이터베이스에 저장하지 않습니다. 문의 또는 검색 방식 변경 시 이전 결과를 초기화하고, 자동 생성한 조회용 탭은 작업 종료 시 닫습니다. 직접 연 상세 조회 탭은 사용자가 닫을 때까지 유지되며, 브라우저 방문 기록이나 업무 시스템의 자체 기록은 해당 브라우저 및 시스템의 관리 정책을 따릅니다.</p>
-<p>마지막 검색 방식만 Chrome의 로컬 확장 프로그램 저장소에 보관하며 확장 프로그램 삭제 또는 해당 저장소 초기화 시 제거됩니다.</p>
+<p>고객정보와 조회 결과는 브라우저 메모리와 화면에서 일시적으로 처리되며 확장 프로그램의 영구 저장소 또는 개발자 데이터베이스에 저장되지 않습니다. 문의 이력과 메모의 재조회용 메모리 캐시는 60초 유효하며, 화면에 표시된 결과는 문의 전환, 새로고침 또는 페이지 종료 등에 따라 교체되거나 제거됩니다. 자동 생성한 회원 조회 탭은 작업 종료 시 닫으며, 직접 연 상세 탭은 사용자가 닫을 때까지 유지됩니다. 브라우저 방문 기록과 업무 시스템 기록에는 각 관리 정책이 적용됩니다.</p>
+<p>마지막 검색 방식만 Chrome 로컬 확장 프로그램 저장소에 보관하며 확장 프로그램 삭제 또는 저장소 초기화 시 제거됩니다.</p>
 <h3>4. 권한 및 보호 조치</h3>
-<p>웹사이트 접근 권한은 지원하는 세 업무 시스템에서 정보를 읽고 검색을 실행하기 위해 사용합니다. storage 권한은 마지막 검색 방식 저장에만 사용합니다. 사용자는 조직에서 부여한 접근 권한 범위 내에서만 업무 목적으로 사용해야 합니다. 확장 프로그램은 기존 시스템의 인증 및 권한을 우회하지 않습니다.</p>
+<p>세 업무 시스템의 웹사이트 접근 권한은 명시된 조회 기능을 제공하기 위해 사용하며 storage 권한은 마지막 검색 방식 저장에 사용합니다. 사용자에게 부여된 정상적인 접근 권한을 이용하며 인증이나 접근 통제를 우회하지 않습니다. 조회 내용은 권한 있는 업무 담당자의 화면에 표시하며 개발자가 별도로 열람할 수 있도록 수집하지 않습니다.</p>
 <h3>5. 이용자 권리 및 문의</h3>
-<p>사용자는 확장 프로그램을 비활성화하거나 삭제하여 추가 처리를 중단할 수 있습니다. 원본 회원정보의 열람, 정정, 삭제 등은 해당 정보를 관리하는 업무 시스템 또는 조직의 개인정보 담당 부서에 요청할 수 있습니다. 확장 프로그램 자체의 개인정보 처리와 관련한 문의는 <a href="https://github.com/minoulami/Privacy-Policy/issues">개발자 문의 채널</a>을 이용해 주세요. 공개 이슈에는 고객정보, 계정 식별자, 로그인 정보 등 개인정보를 작성하지 마세요.</p>
+<p>확장 프로그램을 비활성화하거나 삭제하면 추가 처리를 중단할 수 있습니다. 원본 고객·회원·문의·메모 정보의 열람, 정정, 삭제 요청은 해당 정보를 관리하는 업무 시스템 또는 조직의 개인정보 담당 부서에 문의해 주세요. 확장 프로그램 자체의 처리 관련 문의는 <a href="https://github.com/minoulami/Privacy-Policy/issues">개발자 문의 채널</a>을 이용할 수 있습니다. 공개 이슈에는 개인정보나 로그인 정보를 작성하지 마세요.</p>
 <h3>6. 제한적 사용 및 변경</h3>
-<p>Tube Assist는 Chrome 웹 스토어 사용자 데이터 정책 및 제한적 사용(Limited Use) 요구사항을 준수하도록 사용자 데이터를 명시된 기능에 한해 처리합니다. 개인정보를 맞춤형 광고, 재판매 또는 신용평가 목적으로 사용하지 않습니다. 처리 방식이 변경되면 이 방침을 갱신하고 변경일을 표시합니다.</p>
+<p>Oqupie Assist의 사용자 데이터 이용은 Chrome 웹 스토어 사용자 데이터 정책 및 제한적 사용(Limited Use) 요구사항을 준수합니다. 명시된 업무 지원 기능에 필요한 범위에서만 데이터를 처리하며 맞춤형 광고, 재판매, 신용평가 또는 무관한 분석에 사용하지 않습니다. 처리 방식 변경 시 방침을 갱신하고 변경 사항을 이용자에게 알립니다.</p>
 </section>
 <section id="en" lang="en" aria-labelledby="tab-en">
 <h2>English</h2>
-<p>Tube Assist is a Chrome extension that helps authorized customer support staff look up member information in existing business systems. This policy describes data handling by the extension itself.</p>
+<p>Oqupie Assist (formerly Tube Assist) is an unofficial Chrome extension that helps authorized customer support staff review Oqupie ticket histories, customer memos and member information in connected business systems. This policy covers data handling by the extension itself.</p>
+<p><strong>Revision notice, November 30, 2026:</strong> Version 0.2.0 automatically retrieves customer ticket histories and memos when a ticket detail page is opened, and provides previews of selected tickets.</p>
 <h3>1. Data processed and purposes</h3>
-<ul><li>Customer names (to extract nickname tags), email addresses, user IDs and current ticket identifiers from the support page: to identify the search target and current ticket.</li><li>Player IDs, KG IDs, Member IDs, game names, account status (including restriction and protection status), member lookup links and related identifiers: to display member information and enable detailed lookups and SOOP searches.</li><li>Selected search mode (#, PC, Email): to remember the last selection.</li></ul>
-<p>Member lookups and navigation to other business systems are initiated by the user's search or button click. Data is not used for unrelated advertising, profiling or analytics.</p>
+<ul><li>Customer names, nickname tags, email addresses, user IDs, customer IDs and ticket identifiers: identifying the current customer and search target.</li><li>Ticket numbers, titles, statuses, game names, categories, languages, dates, ticket and reply contents, customer memo contents, authors and dates: providing status counts, lists, memos and previews. History responses may contain message bodies, which are omitted from compact lists. Free-text contents may include contact, payment or health information supplied by customers.</li><li>Player IDs, KG IDs, Member IDs, game names, account status (including restriction and protection status) and lookup links: member lookups and SOOP searches.</li><li>Current legacy page CSRF token and existing authenticated session: performing authorized Oqupie requests.</li><li>Selected search mode (#, PC, Email): remembering the last selection.</li></ul>
+<p>Ticket histories and memos are retrieved automatically upon entering a ticket detail page and can be refreshed. Ticket previews and member searches are initiated by user actions. The extension does not create, edit or delete tickets or customer memos.</p>
 <h3>2. Processing and data transfers</h3>
-<p>The extension reads necessary information from permitted Oqupie, Tube Admin and SOOP member administration pages and performs searches over HTTPS using the user's existing authenticated sessions. The selected search identifier (nickname tag, email address or PC user ID) is provided to Tube Admin. Member IDs are provided to SOOP when the user chooses a SOOP search. Related identifiers may appear in business system URLs when opening member details.</p>
-<p>The extension does not transmit customer information to a separate developer server, advertising service, analytics service or data broker, and does not sell customer information. It does not separately collect or store passwords or authentication tokens. Data and logs maintained by the business systems themselves are subject to those systems' policies and organizational rules.</p>
+<p>The extension makes HTTPS requests to supported Oqupie, Tube Admin and SOOP member administration systems using existing authenticated sessions. Customer IDs, ticket IDs, pagination information and required CSRF tokens are sent to Oqupie. The selected nickname tag, email address or PC user ID is provided to Tube Admin; Member IDs are provided to SOOP when a SOOP search is selected. Identifiers may appear in business system URLs when opening details. Clicking a memo link opens its destination.</p>
+<p>The extension does not send customer information to a separate developer server, advertising or analytics service, or data broker, and does not sell customer information. It does not collect passwords or separately store authentication sessions or CSRF tokens. Records maintained by the business systems are subject to their own policies and organizational rules.</p>
 <h3>3. Storage and retention</h3>
-<p>Customer information and search results are temporarily processed in browser memory and on screen to perform the requested function. They are not persisted in the extension's storage or a developer database. Previous results are cleared when the ticket or search mode changes. Automatically created lookup tabs are closed when the operation finishes. Detail tabs opened by the user remain open until closed by the user. Browser history and business system records are governed by their respective policies.</p>
-<p>Only the last selected search mode is retained in Chrome's local extension storage and is removed when the extension is uninstalled or its storage is cleared.</p>
+<p>Customer information and results are processed temporarily in browser memory and on screen, not in persistent extension storage or a developer database. The in-memory ticket history and memo cache is valid for 60 seconds; displayed results are replaced or removed upon ticket changes, refreshes or page closure. Automatically created member lookup tabs are closed when the operation finishes; user-opened detail tabs remain until closed. Browser history and business system records are governed by their respective policies.</p>
+<p>Only the last selected search mode is retained in Chrome local extension storage and is removed upon uninstallation or storage clearing.</p>
 <h3>4. Permissions and safeguards</h3>
-<p>Website access permissions are used to read information and perform searches in the three supported business systems. The storage permission is used only to remember the last search mode. Users must use the extension for authorized business purposes within the access permissions granted by their organization. The extension does not bypass existing authentication or authorization.</p>
+<p>Website access permissions for the three supported business systems provide the stated lookup features. The storage permission remembers the selected search mode. The extension uses existing authorized access and does not bypass authentication or access controls. Results are displayed to authorized staff; the extension does not collect them for separate developer access.</p>
 <h3>5. User rights and contact</h3>
-<p>Users may stop further processing by disabling or uninstalling the extension. Requests to access, correct or delete source member records may be directed to the business system responsible for the records or the organization's privacy team. For questions about the extension's data handling, use the <a href="https://github.com/minoulami/Privacy-Policy/issues">developer contact channel</a>. Do not include personal information, customer identifiers or login details in public issues.</p>
+<p>Users may stop further processing by disabling or uninstalling the extension. Requests to access, correct or delete source customer, member, ticket or memo records should be directed to the responsible business system or organizational privacy team. For questions about the extension itself, use the <a href="https://github.com/minoulami/Privacy-Policy/issues">developer contact channel</a>. Do not post personal information or login details in public issues.</p>
 <h3>6. Limited Use and changes</h3>
-<p>Tube Assist handles user data solely for its stated functionality in accordance with the Chrome Web Store User Data Policy, including its Limited Use requirements. Data is not used for personalized advertising, resale or credit assessment. This policy will be updated if data handling changes, with the revision date indicated above.</p>
+<p>Oqupie Assist's use of user data complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Data is processed only as necessary for the stated support functionality, not for personalized advertising, resale, credit assessment or unrelated analytics. Changes to data handling will be reflected in this policy and communicated to users.</p>
 </section>
-<footer><a href="https://developer.chrome.com/docs/webstore/program-policies/">Chrome Web Store Program Policies</a> · Tube Assist</footer>
+<footer><a href="https://developer.chrome.com/docs/webstore/program-policies/">Chrome Web Store Program Policies</a> · Oqupie Assist</footer>
 </main>
 <script>
 (() => {
